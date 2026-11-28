@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": 22,
+  "revision": 23,
   "season": "Season 11: Doomsday",
   "seasonShort": "Season 11",
-  "patch": "Nov 19 update (Season 11 update Nov 13, balance post Nov 10)",
-  "updated": "2026-11-21",
-  "nextReview": "2026-11-28",
+  "patch": "Nov 26 update (Season 11 update Nov 13, balance post Nov 10)",
+  "updated": "2026-11-28",
+  "nextReview": "2026-12-05",
   "brackets": [
     {
       "id": "bronze_gold",
@@ -52,12 +52,12 @@
     "Ranked bans at Gold III and above alternate 1-2-2-1, removing six heroes per match."
   ],
   "changelog": [
+    "Weekly review, Nov 28: no tier or counter changes.",
     "Season 11: Nightcrawler joins as a Strategist. Devil Dinosaur, Mantis, Wolverine, Emma Frost and Gambit drop after nerfs; Angela, Black Cat, Squirrel Girl and Black Widow rise after buffs and reworks.",
     "Weekly review, Nov 7: no tier or counter changes.",
     "Season 10.5 update: Iron Man’s missiles now lock on, Phoenix and Cyclops hit harder, Jubilee heals herself while sprinting, and Gorr, Scarlet Witch and Devil Dinosaur were trimmed. Tiers hold for now until results from the new patch come in.",
     "Draft helper: mark heroes Not for me and they rank lower in your picks. A strong counter can still show up, marked so you know.",
-    "Scarlet Witch now shows her controller buttons too, so every hero has them on console. Deadpool’s difficulty is our own estimate of five stars, because the game gives him zero.",
-    "Hero pages now show the game’s difficulty rating and say when each hero shines, so a low-tier hero who suits the match stands out. Every ability now shows its default key on PC, or its controller button on console (Xbox or PlayStation)."
+    "Scarlet Witch now shows her controller buttons too, so every hero has them on console. Deadpool’s difficulty is our own estimate of five stars, because the game gives him zero."
   ],
   "heroes": [
     {
@@ -9616,7 +9616,10 @@
       ["2026-11-11",["blade"],"f","Daywalker Dash","Fixed a stutter during the dash"],
       ["2026-11-18",["black-cat"],"f","Turn of Fortune","Fixed: it sometimes failed to steal Fortune"],
       ["2026-11-18",["mantis"],"f","Life Energy Blast","Hits on barriers and summons no longer make Life Orbs"],
-      ["2026-11-18",["nightcrawler"],"c","Tandem Teleport","NEW: optional setting to accept his teleport invites automatically"]
+      ["2026-11-18",["nightcrawler"],"c","Tandem Teleport","NEW: optional setting to accept his teleport invites automatically"],
+      ["2026-11-25",["groot"],"f","Ironwood, Thornlash and Wild Wall","Fixed: hitting destructible barriers on Museum of Contemplation near his walls could awaken them"],
+      ["2026-11-25",["moon-knight","elsa-bloodstone"],"f","Team-up: Blood Moon","Fixed: the talons couldn’t damage map energy barriers"],
+      ["2026-11-25",["loki","hela"],"f","Team-up: Villain’s Illusion","Fixed: transforming into another hero gave him far too much ultimate charge"]
     ]
   }
 }
