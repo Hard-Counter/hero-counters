@@ -13,14 +13,14 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const REVISION = 23;
+const REVISION = 24;
 
 const META = {
   season: 'Season 11: Doomsday',
   seasonShort: 'Season 11',
-  patch: 'Nov 26 update (Season 11 update Nov 13, balance post Nov 10)',
-  updated: '2026-11-28',
-  nextReview: '2026-12-05',
+  patch: 'Dec 3 update (Season 11 update Nov 13, balance post Nov 10)',
+  updated: '2026-12-05',
+  nextReview: '2026-12-11',
 };
 
 // Season start dates for the patch history in HISTORY. Add each new season and
@@ -69,7 +69,7 @@ const METHODOLOGY = [
 ];
 
 const SEASON_NOTES = [
-  'Season 11: Doomsday began November 13 and runs to December 11. The ranked map pool is unchanged.',
+  'Season 11: Doomsday began November 13 and runs to December 11, when the Season 11.5 mid-season update and its balance changes are due. The ranked map pool is unchanged.',
   'Nightcrawler (Strategist) joined in Season 11. He heals with exploding grenades and teleports to allies, and can carry the whole team to a new spot with his ultimate.',
   'Season 11 trimmed Strategist sustain: Mantis’s sleep is much shorter, and Rocket Raccoon, Ultron, Jubilee and White Fox give less healing or protection.',
   'Devil Dinosaur, Wolverine, Emma Frost and Peni Parker were nerfed. Angela, Black Cat and Black Widow were buffed, and Squirrel Girl and Human Torch were reworked.',
@@ -77,7 +77,7 @@ const SEASON_NOTES = [
 ];
 
 const CHANGELOG = [
-  'Weekly review, Nov 28: no tier or counter changes.',
+  'Weekly review, Dec 5: Angela rises to A from Platinum up after her Season 11 buff kept paying off. The Dec 3 update only fixed bugs (Nightcrawler, Moon Knight, Mantis and Adam Warlock).',
   'Season 11: Nightcrawler joins as a Strategist. Devil Dinosaur, Mantis, Wolverine, Emma Frost and Gambit drop after nerfs; Angela, Black Cat, Squirrel Girl and Black Widow rise after buffs and reworks.',
   'Weekly review, Nov 7: no tier or counter changes.',
   'Season 10.5 update: Iron Man’s missiles now lock on, Phoenix and Cyclops hit harder, Jubilee heals herself while sprinting, and Gorr, Scarlet Witch and Devil Dinosaur were trimmed. Tiers hold for now until results from the new patch come in.',
@@ -102,7 +102,7 @@ const HEROES = [
   ['doctor-strange', 'Doctor Strange', 'V', 'BBBB', 'l', { patchNote: 'Nerfed in Season 11: a weaker shield that recovers more slowly.' }],
   ['magneto', 'Magneto', 'V', 'BBBB', 'l', { patchNote: 'Season 10 cut his health and shield, and Season 10.5 buffed his team-up with Emma Frost. Still the most-played Vanguard.' }],
   ['venom', 'Venom', 'V', 'BBBC', 'l', { patchNote: 'Nerfed in Season 11: Symbiotic Resilience gives less bonus health.' }],
-  ['angela', 'Angela', 'V', 'BBBB', 'l', { patchNote: 'Buffed in Season 11: harder-hitting axes, and Divine Judgement’s speed and bonus health now last a few seconds after she leaves the zone.' }],
+  ['angela', 'Angela', 'V', 'BAAA', 'l', { patchNote: 'Buffed in Season 11: harder-hitting axes, and Divine Judgement’s speed and bonus health now last a few seconds after she leaves the zone. One of the season’s strongest Vanguards from Platinum up.' }],
   ['the-thing', 'The Thing', 'V', 'BBCC', 'm', { consoleShift: 1, platformNote: 'Official data shows him stronger on console.', patchNote: 'Season 10 cut his health and slowed his charge, and Season 10.5 buffed his team-up with Invisible Woman. Stat sites disagree on him, so treat this tier as shaky.' }],
   ['emma-frost', 'Emma Frost', 'V', 'CCCB', 'm', { patchNote: 'Nerfed in Season 11: a weaker, slower-recovering barrier, and Psychic Spear’s extraction hits low-health heroes harder but tanks less.' }],
   ['groot', 'Groot', 'V', 'CCCB', 'l', { patchNote: 'Mixed changes in Season 11: Ironwood Wall has less health, and Thornlash Wall hits harder once awakened.' }],
@@ -4120,6 +4120,11 @@ const HISTORY = [
   ['2026-11-25', 'groot', 'fix', 'Ironwood, Thornlash and Wild Wall', 'Fixed: hitting destructible barriers on Museum of Contemplation near his walls could awaken them'],
   ['2026-11-25', 'moon-knight+elsa-bloodstone', 'fix', 'Team-up: Blood Moon', 'Fixed: the talons couldn’t damage map energy barriers'],
   ['2026-11-25', 'loki+hela', 'fix', 'Team-up: Villain’s Illusion', 'Fixed: transforming into another hero gave him far too much ultimate charge'],
+  ['2026-12-02', 'nightcrawler', 'fix', 'Tandem Teleport', 'Fixed: used right at the edge of an allied spawn door, it could fail to bring the teammate along'],
+  ['2026-12-02', 'moon-knight', 'fix', 'Ancient Ankh', 'Fixed: summons could block his Ankhs so they failed to appear'],
+  ['2026-12-02', 'moon-knight+elsa-bloodstone', 'fix', 'Team-up: Blood Moon', 'Fixed: summons could block the Ankh so it failed to appear'],
+  ['2026-12-02', 'mantis', 'fix', 'Movement', 'Fixed: reconnecting after a disconnect while hit by Hulk’s ultimate could leave her unable to move'],
+  ['2026-12-02', 'adam-warlock', 'fix', 'Movement', 'Fixed: reconnecting after a disconnect while hit by Hulk’s ultimate could leave him unable to move'],
 ];
 
 // ---------------------------------------------------------------------------
